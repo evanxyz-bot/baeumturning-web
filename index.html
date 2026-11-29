@@ -363,7 +363,7 @@ html.ua-and .st-as,html.ua-ios .st-gp{display:none}
 .review-card .t{font-size:16.8px;font-weight:700;letter-spacing:-0.02em;flex:1}
 .review-card .ch{opacity:.8;font-size:17.9px}
 .bars{display:flex;flex-direction:column;gap:9px;margin-top:4px}
-.barrow{display:grid;grid-template-columns:34px 1fr 30px;align-items:center;gap:8px}
+.barrow{display:grid;grid-template-columns:40px 1fr 34px;align-items:center;gap:8px}
 .barrow .lb{font-size:12.3px;color:#4b5563;font-weight:500;text-align:right;white-space:nowrap}
 /* 앱 RadarChartSection 과 동일: h-2.5 · bg-gray-200 · rounded-none · 60% 눈금 2px */
 .track{position:relative;height:10px;background:#e5e7eb;border-radius:0;overflow:hidden}
@@ -687,11 +687,60 @@ a:hover .brand-wm{transform:scale(1.03)}
 .chart-anim .ln:nth-of-type(8){animation-delay:1.35s}
 .chart-anim .dt{opacity:0;animation:popDot .45s var(--ease-spring) 2s forwards}
 .l-bars .fill{transform-origin:left;animation:growX 1s var(--ease-spring) both}
+.radar7{display:block;width:100%;height:auto;margin-top:2px}
+.radar7 .rd-lab{font-size:11.2px;font-weight:600;fill:#6b7280}
+.rd-grow{animation:rdGrow .9s var(--ease-spring) 1.2s both}@keyframes rdGrow{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+.rd-foot{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:2px;font-size:12px}
+.rd-foot .r1{display:flex;align-items:center;gap:5px;font-weight:600;color:var(--text);white-space:nowrap}.rd-foot .r1 svg{color:#2f9183}
+.rd-foot .r2{display:flex;align-items:center;gap:5px;color:var(--text-3);font-size:11px}.rd-foot .r2 i{display:inline-block;width:12px;border-top:1.5px dashed #c46a5e}
+@media (prefers-reduced-motion:reduce){.rd-grow{animation:none}}
+/* 폰 카드 줄 — AI 학습 보고서 쪽 예시 두 장(취약 단원 처방전·남은 기간 계획, 2026-11-29). 앱 ReportBody 의 색·모양을 따른다 */
+.mc-r{float:right;font-weight:500;color:var(--text-3);font-size:12.3px}
+.l-rx .mini-card,.l-alloc .mini-card{width:238px}
+.rx-goal{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
+.rx-goal span{font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:6px;background:#eef2f6;color:var(--text-2);border:1px solid #dde4ec}
+.rx-goal .lo{color:#c0492f}.rx-goal .hi,.rx-line .hi{color:#2f9183}
+.rx-line .lo{color:#c0492f}
+.rx-u{display:flex;align-items:baseline;gap:5px;font-size:12px;color:var(--text-2)}
+.rx-u span{flex:1;min-width:0}.rx-u b{color:#c0492f;font-size:14px}.rx-u small{font-size:10.5px;color:var(--text-4)}
+.rx-bar{height:6px;border-radius:3px;background:#eef2f6;margin:3px 0 7px;overflow:hidden}.rx-bar i{display:block;height:100%;background:#c46a5e;border-radius:3px}
+.l-rx .rx-line{margin:4px 0 9px}
+.rx-line{font-size:12.5px;color:var(--text-2);margin:0 0 10px;line-height:1.5;word-break:keep-all}
+.rx-sub{font-size:12px;font-weight:700;color:var(--text);margin:0 0 6px}
+.rx-tips{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.rx-tips li{display:flex;gap:7px;font-size:12px;line-height:1.45;color:var(--text-2);word-break:keep-all}
+.rx-tips i{flex:0 0 16px;height:16px;border-radius:50%;background:#0b5c50;color:#fff;font-style:normal;font-size:10px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+.al-rows{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;align-items:center;column-gap:8px;row-gap:5px}
+.al-s{font-size:12px;font-weight:700;color:var(--text)}
+.al-t{height:9px;border-radius:4px;background:#e6ecf2;overflow:hidden}
+.al-t i{display:block;height:100%;border-radius:4px;background:#2f9183}
+.al-rows b{font-size:12px;color:var(--text-2);text-align:right;min-width:30px}
+.al-u{grid-column:2 / -1;display:flex;flex-wrap:wrap;gap:4px}
+.al-u:empty{display:none}
+.al-u em{font-style:normal;font-size:10.5px;font-weight:600;padding:1px 6px;border-radius:4px;background:#eef2f6;color:var(--text-3)}
+.al-u em.dn{background:rgba(192,73,47,.09);color:#c0492f}.al-u em.up{background:rgba(47,145,131,.10);color:#2f9183}
+.al-foot{font-size:11px;color:var(--text-4);margin:8px 0 0}
+.l-curve .mini-card{width:238px}
+.fc-leg i.me{border-top-color:#0b5c50}
+.fcurve{display:block;width:100%;height:auto;margin-top:2px}
+.fcurve .fc-ax{font-size:9.5px;fill:#9ca3af}
+.fcurve .fc-lab{font-size:10.5px;font-weight:700}
+.fc-draw{stroke-dasharray:320;stroke-dashoffset:320;animation:fcDraw 1.4s ease-out .6s forwards}@keyframes fcDraw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.fc-draw{animation:none;stroke-dashoffset:0}}
+.fc-leg{display:flex;justify-content:center;gap:10px;font-size:10.5px;color:var(--text-3);margin-top:4px}
+.fc-leg span{display:flex;align-items:center;gap:4px}
+.fc-leg i{display:inline-block;width:14px;border-top:2.5px solid #2f9183}.fc-leg i.bs{border-top:2px dashed #9ca3af}
+.fc-leg b{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2f9183}.fc-leg b.ng{background:#c46a5e}
+.fc-foot{font-size:11.5px;color:var(--text-2);text-align:center;margin:6px 0 0;word-break:keep-all;line-height:1.45}
+.fc-foot b{color:#2f9183}
 .l-bars .barrow:nth-child(1) .fill{animation-delay:1.15s}
 .l-bars .barrow:nth-child(2) .fill{animation-delay:1.3s}
 .l-bars .barrow:nth-child(3) .fill{animation-delay:1.45s}
 .l-bars .barrow:nth-child(4) .fill{animation-delay:1.6s}
 .l-bars .barrow:nth-child(5) .fill{animation-delay:1.75s}
+.l-bars .barrow:nth-child(6) .fill{animation-delay:1.9s}
+.l-bars .barrow:nth-child(7) .fill{animation-delay:2.05s}
+.l-bars .barrow:nth-child(8) .fill{animation-delay:2.2s}
 .l-weak .fbar i{transform-origin:left;animation:growX 1s var(--ease-spring) 1.7s both}
 
 /* ============ de-AI 오버라이드 (2026-08-17) ============
@@ -1082,6 +1131,9 @@ body::before{background:
      (2026-09-12 대표 지시). 칩은 행1 아래쪽, 버튼은 행2 위쪽에 붙여 가운데서 만난다. */
   .stage{row-gap:8px}
   .stage .hcm-labels{grid-column:1;grid-row:1;align-self:end;gap:8px}
+  /* 설치 버튼이 헤더로 올라가 왼쪽 칸에 칩만 남았다 — 칩 3개를 폰 높이 전체에 고르게 벌린다(2026-11-29 대표 지시) */
+  .stage .hcm-labels{grid-row:1 / span 2;align-self:stretch;justify-content:center}
+  .stage .hcm-labels.hcm-labels{gap:14px}
   .stage .cta-zone{grid-column:1;grid-row:2;align-self:start;justify-self:stretch;margin-top:0}
   .stage .scene{grid-column:2;grid-row:1 / span 2;align-self:center}
   .stage .hero-cards-m{grid-column:1 / -1;grid-row:3}
@@ -1333,7 +1385,7 @@ body::before{background:
   border-right:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong)}
 .cal .hd div:last-child{border-right:0}
 .cal .hd .sun{color:#e57373}.cal .hd .sat{color:#64a3e0}
-.cal .cd{position:relative;height:33px;overflow:hidden;border-right:1px solid var(--border-strong);
+.cal .cd{position:relative;height:47px;overflow:hidden;border-right:1px solid var(--border-strong);
   border-bottom:1px solid var(--border-strong)}
 .cal .rw .cd:last-child{border-right:0}
 .cal .rw:last-child .cd{border-bottom:0}
@@ -1342,7 +1394,9 @@ body::before{background:
   font-size:10.2px;font-weight:700;color:var(--text-2)}
 .cal .n.ph{background:#fff;box-shadow:0 1px 2px rgba(13,38,33,.16)}
 .cal .n.tod{background:var(--accent);color:#fff}
-.cal .wcim{position:absolute;inset:0;width:100%;height:100%}
+.cal .wcim{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cal .cd.sel{box-shadow:inset 0 0 0 2px var(--accent)}.cal .cd.sel .wcim{z-index:-1}.cal .cd.sel{isolation:isolate}
+.daylog .dphoto img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1}
 .cal .memo{position:absolute;left:2px;right:2px;bottom:2px;font-style:normal;font-size:8.6px;font-weight:700;
   background:var(--accent-soft);color:var(--accent-strong);border-radius:3px;text-align:center;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1937,6 +1991,51 @@ body{word-break:keep-all;overflow-wrap:break-word}
         <div class="hcm-labels"></div>
         <div class="hcm-strip"></div>
         <p class="hcm-hint">← 옆으로 넘겨 보세요 →</p>
+        <!-- 폰 카드 줄 전용 — AI 학습 보고서의 쪽(취약 단원 처방전·남은 기간 계획)을 옮긴 예시(2026-11-29 대표 지시:
+             '학습 성적표·과목별 점수는 단순 기능이니 빼고 AI 학습 보고서 영역으로'). 숫자는 과목 균형 카드(평균 70.3)와 같은 가상 학생.
+             PC 3D 장면에는 없다 — 아래 스크립트가 줄로 옮긴다. -->
+        <div class="hcm-extra" hidden>
+          <!-- 머신러닝 분석(합격 가능성) — 60점 이상(위 점)·미만(아래 점) 응시 기록에 S자 곡선을 맞춰 응시 전 정답률별 과목 합격 가능성을 그린다(로지스틱 회귀를 낱말 없이 모양으로,
+               backend/research/pass_model.py 의 과목 60점 모델과 같은 모양). 앱 원칙대로 단일 % 없이 구간('합격권')만.
+               2026-11-29 대표 '머신러닝 넣을거니까 미리 그걸로'. 엔진에 모델이 들어가기 전에는 배포하지 않는다. -->
+          <div class="layer l-curve"><div class="lf">
+            <div class="mini-card">
+              <div class="mc-title">머신러닝 분석 <span class="mc-r">합격 가능성</span></div>
+              <svg class="fcurve" viewBox="0 0 250 132" role="img" aria-label="머신러닝 분석 예시 — 60점 이상·미만 응시 기록(점)으로 학습한 S자 곡선이 응시 전 정답률에 따른 과목 합격 가능성을 가늠하고, 나는 합격권에 있다"><g stroke="#e5e7eb" stroke-width="1"><line x1="40" x2="234" y1="14.0" y2="14.0"/><line x1="40" x2="234" y1="58.0" y2="58.0"/><line x1="40" x2="234" y1="102.0" y2="102.0"/></g><text x="35" y="17.5" text-anchor="end" class="fc-ax">높음</text><text x="35" y="105.5" text-anchor="end" class="fc-ax">낮음</text><text x="40.0" y="116" text-anchor="middle" class="fc-ax">20%</text><text x="88.5" y="116" text-anchor="middle" class="fc-ax">40%</text><text x="137.0" y="116" text-anchor="middle" class="fc-ax">60%</text><text x="185.5" y="116" text-anchor="middle" class="fc-ax">80%</text><text x="234.0" y="116" text-anchor="middle" class="fc-ax">100%</text><text x="137" y="127" text-anchor="middle" class="fc-ax">응시 전 기출 정답률</text><circle cx="117.6" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="132.1" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="144.3" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="151.6" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="163.7" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="173.4" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="185.5" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="200.0" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="214.6" cy="18.0" r="3.2" fill="#2f9183" fill-opacity=".75"/><circle cx="52.1" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="66.7" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="83.7" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="98.2" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="110.3" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="122.5" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><circle cx="139.4" cy="98.0" r="3.2" fill="#c46a5e" fill-opacity=".75"/><path class="fc-draw" d="M40.0,100.7 L42.4,100.5 L44.9,100.4 L47.3,100.1 L49.7,99.9 L52.1,99.7 L54.5,99.4 L57.0,99.0 L59.4,98.7 L61.8,98.3 L64.2,97.8 L66.7,97.3 L69.1,96.8 L71.5,96.1 L73.9,95.4 L76.4,94.7 L78.8,93.8 L81.2,92.9 L83.7,91.9 L86.1,90.7 L88.5,89.5 L90.9,88.2 L93.3,86.7 L95.8,85.1 L98.2,83.4 L100.6,81.6 L103.1,79.7 L105.5,77.6 L107.9,75.5 L110.3,73.2 L112.8,70.8 L115.2,68.4 L117.6,65.8 L120.0,63.3 L122.5,60.6 L124.9,58.0 L127.3,55.4 L129.7,52.7 L132.1,50.2 L134.6,47.6 L137.0,45.2 L139.4,42.8 L141.9,40.5 L144.3,38.4 L146.7,36.3 L149.1,34.4 L151.6,32.6 L154.0,30.9 L156.4,29.3 L158.8,27.8 L161.2,26.5 L163.7,25.3 L166.1,24.1 L168.5,23.1 L171.0,22.2 L173.4,21.3 L175.8,20.6 L178.2,19.9 L180.7,19.2 L183.1,18.7 L185.5,18.2 L187.9,17.7 L190.3,17.3 L192.8,17.0 L195.2,16.6 L197.6,16.3 L200.0,16.1 L202.5,15.9 L204.9,15.6 L207.3,15.5 L209.8,15.3 L212.2,15.2 L214.6,15.0 L217.0,14.9 L219.5,14.8 L221.9,14.7 L224.3,14.6 L226.7,14.6 L229.2,14.5 L231.6,14.4 L234.0,14.4" fill="none" stroke="#0b5c50" stroke-width="2.6" stroke-linecap="round"/><circle cx="166.1" cy="24.1" r="4.5" fill="#fff" stroke="#0b5c50" stroke-width="2.2"/><text x="174.1" y="42.1" class="fc-lab" fill="#0b5c50">나 · 합격권</text></svg>
+              <div class="fc-leg"><span><i class="me"></i>예측 곡선</span><span><b class="ok"></b>60점 이상</span><span><b class="ng"></b>60점 미만</span></div>
+              <p class="fc-foot">응시 기록으로 학습한 모델이<br>과목별 <b>합격 가능성</b>을 가늠해요</p>
+            </div>
+          </div></div>
+          <!-- 3번(처방전)+5번(실점 집중 단원) 합침(2026-11-29 대표 '별 내용이 없어 보여') — 보고서 '취약 단원 처방전' 쪽 순서: 실점 큰 단원 → 올리면 평균 → 공략 요령 -->
+          <div class="layer l-rx"><div class="lf">
+            <div class="mini-card">
+              <div class="mc-title">AI 학습 보고서 <span class="mc-r">취약 단원 처방전</span></div>
+              <div class="rx-sub">실점 큰 단원</div>
+              <div class="rx-u"><span>영어 · 빈칸 추론</span><b>-48점</b><small>오답 12/13</small></div>
+              <div class="rx-bar"><i style="width:100%"></i></div>
+              <div class="rx-u"><span>과학 · 힘과 운동</span><b>-36점</b><small>오답 9/24</small></div>
+              <div class="rx-bar"><i style="width:75%"></i></div>
+              <p class="rx-line">여기부터 잡으면 평균 <b>70.3</b> → <b class="hi">74.3점</b></p>
+              <div class="rx-sub">공략 요령</div>
+              <ol class="rx-tips">
+                <li><i>1</i><span>빈칸 추론은 앞뒤 문장 연결부터</span></li>
+                <li><i>2</i><span>힘과 운동은 기출 10문제로 공식부터</span></li>
+              </ol>
+            </div>
+          </div></div>
+          <div class="layer l-alloc"><div class="lf">
+            <div class="mini-card">
+              <div class="mc-title">과목별 시간 배분 추천</div>
+              <div class="al-rows">
+                <span class="al-s">영어</span><span class="al-t"><i style="width:100%"></i></span><b>32%</b><span class="al-u"><em class="dn">▼ 빈칸 추론</em><em>어휘</em></span>
+                <span class="al-s">과학</span><span class="al-t"><i style="width:81%"></i></span><b>26%</b><span class="al-u"><em class="dn">▼ 힘과 운동</em><em class="up">▲ 생명</em></span>
+                <span class="al-s">사회</span><span class="al-t"><i style="width:56%"></i></span><b>18%</b><span class="al-u"></span>
+                <span class="al-s">수학</span><span class="al-t"><i style="width:38%"></i></span><b>12%</b><span class="al-u"></span>
+              </div>
+              <p class="al-foot">이 비율로 나누면 평균이 가장 빨리 올라요</p>
+            </div>
+          </div></div>
+        </div>
       </div>
       <div class="scene">
         <div class="s3d-scale">
@@ -1953,13 +2052,13 @@ body{word-break:keep-all;overflow-wrap:break-word}
                    떠 있는 카드 영역(왼쪽 svg y204~429 · 오른쪽 y214~437)을 지나지 않는
                    각도로 잡아, 어느 폭에서도 중간이 잘리지 않는다. -->
               <path class="wl" d="M230 150 L6 99"/>
-              <path class="wl" d="M420 660 L560 538"/>
+              <path class="wl" d="M420 660 L560 572"/>
               <path class="wl" d="M300 640 L38 688"/>
               <circle class="wn" cx="-4" cy="97" r="5"/>
-              <circle class="wn" cx="566" cy="534" r="5" style="animation-delay:.9s"/>
+              <circle class="wn" cx="566" cy="568" r="5" style="animation-delay:.9s"/>
               <circle class="wn" cx="26" cy="690" r="5" style="animation-delay:1.7s"/>
               <text x="10" y="104">학습 보고서</text>
-              <text x="580" y="528"><tspan x="580">데이터 기반</tspan><tspan x="580" dy="21">약점 분석</tspan></text>
+              <text x="580" y="562"><tspan x="580">데이터 기반</tspan><tspan x="580" dy="21">약점 분석</tspan></text>
               <!-- 세 번째 라벨 — 학습 알림 → 검정고시 점수 대학별 환산(2026-09-11 대표 지시).
                    길어서 두 줄로 나눈다. 폰의 칩은 이 글을 읽어 만들므로 두 줄이 한 줄로 합쳐진다. -->
               <text x="40" y="697"><tspan x="40">검정고시 점수</tspan><tspan x="40" dy="21">대학별 환산</tspan></text>
@@ -1988,20 +2087,18 @@ body{word-break:keep-all;overflow-wrap:break-word}
                       <!-- 앱 실제 화면(2026-09-11 실측): 일~토 한 달 표에 공부 인증 사진이 칸을 채우고,
                            날짜는 그 위 흰 동그라미. 사진 없이 메모만 남긴 날은 'N과목' 칩.
                            고른 날 아래에 그날의 공부 기록(사진 한 장 + 과목별 한 줄)이 열린다.
-                           사진은 실사진 대신 그린 것 — 저작권 걸릴 일 없이 쓰려고. -->
+                           사진은 빠나나로 만든 공부 인증 사진(2026-11-27 대표 '공부인증 이미지로 채워', brand/cal/study-N.webp). -->
                       <div class="cal">
                         <div class="hd"><div class="sun">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div class="sat">토</div></div>
-                          <div class="rw"><div class="cd"></div><div class="cd"></div><div class="cd"><span class="n">1</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#f4efe4"/><g stroke="#cdc2aa" stroke-width="2" stroke-linecap="round"><path d="M7 14h24M7 22h26M7 30h18M7 38h22"/></g><rect x="7" y="19.5" width="16" height="5" rx="2.5" fill="#f0d68a"/></svg><span class="n ph">2</span></div><div class="cd"><span class="n">3</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#eaf0f7"/><g stroke="#d6e0ec" stroke-width="1.4"><path d="M10 0v50M20 0v50M30 0v50M0 14h40M0 28h40M0 42h40"/></g><path d="M6 40q14-26 28 0" fill="none" stroke="#2f9183" stroke-width="3" stroke-linecap="round"/></svg><span class="n ph">4</span></div><div class="cd"><span class="n">5</span></div></div>
-                          <div class="rw"><div class="cd"><span class="n">6</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#f2f0f7"/><g fill="#cfc7de"><rect x="7" y="12" width="12" height="4" rx="2"/><rect x="22" y="12" width="12" height="4" rx="2"/><rect x="7" y="32" width="10" height="4" rx="2"/><rect x="20" y="32" width="14" height="4" rx="2"/></g><rect x="7" y="21" width="15" height="6" rx="3" fill="#9ad7cd"/></svg><span class="n ph">7</span></div><div class="cd"><span class="n">8</span></div><div class="cd"><span class="n">9</span><em class="memo">2과목</em></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#f4efe4"/><g stroke="#cdc2aa" stroke-width="2" stroke-linecap="round"><path d="M7 14h24M7 22h26M7 30h18M7 38h22"/></g><rect x="7" y="19.5" width="16" height="5" rx="2.5" fill="#f0d68a"/></svg><span class="n ph">10</span></div><div class="cd sel"><span class="n tod">11</span></div><div class="cd"><span class="n">12</span></div></div>
-                          <div class="rw"><div class="cd"><span class="n">13</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#eaf0f7"/><g stroke="#d6e0ec" stroke-width="1.4"><path d="M10 0v50M20 0v50M30 0v50M0 14h40M0 28h40M0 42h40"/></g><path d="M6 40q14-26 28 0" fill="none" stroke="#2f9183" stroke-width="3" stroke-linecap="round"/></svg><span class="n ph">14</span></div><div class="cd"><span class="n">15</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#f2f0f7"/><g fill="#cfc7de"><rect x="7" y="12" width="12" height="4" rx="2"/><rect x="22" y="12" width="12" height="4" rx="2"/><rect x="7" y="32" width="10" height="4" rx="2"/><rect x="20" y="32" width="14" height="4" rx="2"/></g><rect x="7" y="21" width="15" height="6" rx="3" fill="#9ad7cd"/></svg><span class="n ph">16</span></div><div class="cd"><span class="n">17</span></div><div class="cd"><span class="n">18</span><em class="memo">1과목</em></div><div class="cd"><span class="n">19</span></div></div>
-                          <div class="rw"><div class="cd"><span class="n">20</span></div><div class="cd"><span class="n">21</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#f4efe4"/><g stroke="#cdc2aa" stroke-width="2" stroke-linecap="round"><path d="M7 14h24M7 22h26M7 30h18M7 38h22"/></g><rect x="7" y="19.5" width="16" height="5" rx="2.5" fill="#f0d68a"/></svg><span class="n ph">22</span></div><div class="cd"><span class="n">23</span></div><div class="cd"><svg class="wcim" viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="40" height="50" fill="#eaf0f7"/><g stroke="#d6e0ec" stroke-width="1.4"><path d="M10 0v50M20 0v50M30 0v50M0 14h40M0 28h40M0 42h40"/></g><path d="M6 40q14-26 28 0" fill="none" stroke="#2f9183" stroke-width="3" stroke-linecap="round"/></svg><span class="n ph">24</span></div><div class="cd"><span class="n">25</span></div><div class="cd"><span class="n">26</span></div></div>
+                          <div class="rw"><div class="cd"></div><div class="cd"></div><div class="cd"><span class="n">1</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-3.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">2</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-4.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">3</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-6.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">4</span></div><div class="cd"><span class="n">5</span></div></div>
+                          <div class="rw"><div class="cd"><img class="wcim" src="/brand/cal/study-8.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">6</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-1.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">7</span></div><div class="cd"><span class="n">8</span></div><div class="cd"><span class="n">9</span><em class="memo">2과목</em></div><div class="cd"><img class="wcim" src="/brand/cal/study-2.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">10</span></div><div class="cd sel"><img class="wcim" src="/brand/cal/study-1.webp" alt="" width="160" height="160" loading="lazy"><span class="n tod">11</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-4.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">12</span></div></div>
+                          <div class="rw"><div class="cd"><img class="wcim" src="/brand/cal/study-6.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">13</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-7.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">14</span></div><div class="cd"><span class="n">15</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-1.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">16</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-5.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">17</span></div><div class="cd"><span class="n">18</span><em class="memo">1과목</em></div><div class="cd"><span class="n">19</span></div></div>
+                          <div class="rw"><div class="cd"><span class="n">20</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-4.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">21</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-6.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">22</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-7.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">23</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-8.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">24</span></div><div class="cd"><span class="n">25</span></div><div class="cd"><img class="wcim" src="/brand/cal/study-5.webp" alt="" width="160" height="160" loading="lazy"><span class="n ph">26</span></div></div>
                       </div>
                       <div class="daylog anim-in">
                         <div class="dt">2026. 09. 11 공부 기록</div>
                         <div class="row">
-                          <div class="dphoto">
-                            <svg viewBox="0 0 80 60" aria-hidden="true"><rect width="80" height="60" fill="#f4efe4"/><rect x="5" y="6" width="70" height="48" rx="3" fill="#fffdf7" stroke="#e6dcc8"/><g stroke="#c9bfa8" stroke-width="1.8" stroke-linecap="round"><path d="M12 17h44M12 25h52M12 33h36M12 41h46"/></g><rect x="12" y="22.4" width="30" height="5.2" rx="2.6" fill="#f0d68a"/><path d="M57 46l14-14 4 4-14 14-6 1.6z" fill="#8fa7c4"/></svg>
-                          </div>
+                          <div class="dphoto"><img src="/brand/cal/study-1.webp" alt="" width="160" height="160" loading="lazy"></div>
                           <div class="dmemos">
                             <div class="dm"><i style="background:#2f9183"></i>국어 · 비문학 지문 5개</div>
                             <div class="dm"><i style="background:#5878a0"></i>수학 · 이차함수 20문제</div>
@@ -2059,7 +2156,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
                       <div class="ures">
                         <div class="uv anim-in"><span class="un"><b>포커스대학교</b><small>전문대 · 서울 · 2027학년도</small></span><span class="gr"><b>390.00<i> 점</i></b><small>2.00등급 상당</small></span></div>
                         <div class="uv anim-in"><span class="un"><b>배움대학교</b><small>4년제 · 인천 · 2027학년도 수시</small></span><span class="gr"><b>2.79<i> 등급</i></b></span></div>
-                        <div class="uv anim-in"><span class="un"><b>터닝대학교</b><small>4년제 · 경기 · 2027학년도</small></span><span class="gr"><b>3<i> 등급</i></b></span></div>
+                        <div class="uv anim-in"><span class="un"><b>검고대학교</b><small>4년제 · 경기 · 2027학년도</small></span><span class="gr"><b>3<i> 등급</i></b></span></div>
                       </div>
                     </div>
                   </div>
@@ -2176,14 +2273,9 @@ body{word-break:keep-all;overflow-wrap:break-word}
             <!-- floating layer: 과목별 점수 (우측 하단) -->
             <div class="layer l-bars"><div class="lf">
               <div class="mini-card">
-                <div class="mc-title">과목별 점수 <span style="float:right;font-weight:500;color:var(--text-3);font-size:12.3px">최근 2회차 평균</span></div>
-                <div class="bars">
-                  <div class="barrow"><span class="lb">평균</span><div class="track"><span class="fill" style="width:60%;background:#5b6675"></span><span class="pass avg"></span></div><span class="vl tnum" style="color:#5b6675">60</span></div>
-                  <div class="barrow"><span class="lb">국어</span><div class="track"><span class="fill" style="width:89%;background:#2f9183"></span><span class="pass"></span></div><span class="vl tnum">89</span></div>
-                  <div class="barrow"><span class="lb">영어</span><div class="track"><span class="fill" style="width:38%;background:#c46a5e"></span><span class="pass"></span></div><span class="vl tnum" style="color:#c46a5e">38</span></div>
-                  <div class="barrow"><span class="lb">수학</span><div class="track"><span class="fill" style="width:76%;background:#c49a5e"></span><span class="pass"></span></div><span class="vl tnum">76</span></div>
-                  <div class="barrow"><span class="lb">사회</span><div class="track"><span class="fill" style="width:32%;background:#c46a5e"></span><span class="pass"></span></div><span class="vl tnum" style="color:#c46a5e">32</span></div>
-                </div>
+                <div class="mc-title">AI 학습 보고서 <span style="float:right;font-weight:500;color:var(--text-3);font-size:12.3px">과목 균형</span><!-- 그래프 모양: shadcn chart-radar-grid-fill + chart-radar-dots(Recharts)를 정적 SVG 로 옮김(대표 11-27) --></div>
+                <svg class="radar7" viewBox="0 0 250 178" role="img" aria-label="AI 학습 보고서 과목 균형 7각 그래프 예시 — 빨간 점선이 합격선 60"><g fill="#2f9183" stroke="#2f9183" opacity=".2"><polygon points="125.0,32.0 171.9,54.6 183.5,105.4 151.0,146.1 99.0,146.1 66.5,105.4 78.1,54.6"/><polygon points="125.0,44.0 162.5,62.1 171.8,102.7 145.8,135.2 104.2,135.2 78.2,102.7 87.5,62.1"/><polygon points="125.0,56.0 153.1,69.6 160.1,100.0 140.6,124.4 109.4,124.4 89.9,100.0 96.9,69.6"/><polygon points="125.0,68.0 143.8,77.0 148.4,97.3 135.4,113.6 114.6,113.6 101.6,97.3 106.2,77.0"/><polygon points="125.0,80.0 134.4,84.5 136.7,94.7 130.2,102.8 119.8,102.8 113.3,94.7 115.6,84.5"/><line x1="125" y1="92" x2="125.0" y2="32.0"/><line x1="125" y1="92" x2="171.9" y2="54.6"/><line x1="125" y1="92" x2="183.5" y2="105.4"/><line x1="125" y1="92" x2="151.0" y2="146.1"/><line x1="125" y1="92" x2="99.0" y2="146.1"/><line x1="125" y1="92" x2="66.5" y2="105.4"/><line x1="125" y1="92" x2="78.1" y2="54.6"/></g><polygon points="125.0,56.0 153.1,69.6 160.1,100.0 140.6,124.4 109.4,124.4 89.9,100.0 96.9,69.6" fill="none" stroke="#c46a5e" stroke-width="1.3" stroke-dasharray="4 3"/><g class="rd-grow" style="transform-origin:125px 92px"><polygon points="125.0,38.6 160.7,63.6 150.7,97.9 141.7,126.6 112.5,117.9 77.0,102.9 83.3,58.7" fill="#2f9183" fill-opacity=".6"/><circle cx="125.0" cy="38.6" r="3.4" fill="#2f9183"/><circle cx="160.7" cy="63.6" r="3.4" fill="#2f9183"/><circle cx="150.7" cy="97.9" r="3.4" fill="#2f9183"/><circle cx="141.7" cy="126.6" r="3.4" fill="#2f9183"/><circle cx="112.5" cy="117.9" r="3.4" fill="#2f9183"/><circle cx="77.0" cy="102.9" r="3.4" fill="#2f9183"/><circle cx="83.3" cy="58.7" r="3.4" fill="#2f9183"/></g><text x="125.0" y="24.0" text-anchor="middle" class="rd-lab">국어 <tspan fill="#374151" font-weight="800">89</tspan></text><text x="181.3" y="51.1" text-anchor="start" class="rd-lab">수학 <tspan fill="#374151" font-weight="800">76</tspan></text><text x="195.2" y="112.0" text-anchor="start" class="rd-lab">영어 <tspan fill="#c46a5e" font-weight="800">44</tspan></text><text x="156.2" y="160.9" text-anchor="start" class="rd-lab">사회 <tspan fill="#374151" font-weight="800">64</tspan></text><text x="93.8" y="160.9" text-anchor="end" class="rd-lab">과학 <tspan fill="#c46a5e" font-weight="800">48</tspan></text><text x="54.8" y="112.0" text-anchor="end" class="rd-lab">한국사 <tspan fill="#374151" font-weight="800">82</tspan></text><text x="68.7" y="51.1" text-anchor="end" class="rd-lab">도덕 <tspan fill="#374151" font-weight="800">89</tspan></text></svg>
+                <div class="rd-foot"><div class="r1"><span>평균 <b class="tnum">70.3</b> · 합격선보다 <b class="tnum">10.3</b>점 위</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></div><div class="r2">최근 2회차 평균 · <i></i>합격선 60</div></div>
               </div>
             </div></div>
 
@@ -2191,9 +2283,9 @@ body{word-break:keep-all;overflow-wrap:break-word}
             <div class="layer l-weak"><div class="lf">
               <div class="float-chip">
                 <div class="fh"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#075c50" stroke-width="2.4"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg> 실점 집중 단원</div>
-                <div class="fr"><span>도덕 · 환경윤리</span><b class="tnum">-48점<small>오답 12/13</small></b></div>
+                <div class="fr"><span>영어 · 빈칸 추론</span><b class="tnum">-48점<small>오답 12/13</small></b></div>
                 <div class="fbar"><i style="width:100%"></i></div>
-                <div class="fr" style="margin-top:8px"><span>한국사 · 일제강점기</span><b class="tnum">-36점<small>오답 9/24</small></b></div>
+                <div class="fr" style="margin-top:8px"><span>과학 · 힘과 운동</span><b class="tnum">-36점<small>오답 9/24</small></b></div>
                 <div class="fbar"><i style="width:75%;animation-delay:1.9s"></i></div>
               </div>
             </div></div>
@@ -2201,7 +2293,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
             <!-- floating layer: 학습 성적표 (우측 공백, 대시보드 풀카드) -->
             <div class="layer l-pass"><div class="lf">
               <div class="mini-card pass-card">
-                <div class="mc-title">학습 성적표 <span style="float:right;font-weight:500;color:var(--text-3);font-size:12.3px">26년 2회차 대비</span></div>
+                <div class="mc-title">학습 성적표 <span style="float:right;font-weight:500;color:var(--text-3);font-size:12.3px">27년 1회차 대비</span></div>
                 <div class="pm-head">합격선에서 <span class="big tnum">10점</span> 넘었어요</div>
                 <div class="pm-sub">평균 <b class="tnum">70.3</b> · 지난 대비 <b class="up tnum">&#9650;6</b></div>
                 <div class="pm-bar">
@@ -2899,6 +2991,8 @@ document.querySelectorAll('.hubitem').forEach(function(item){
     // tspan 으로 줄을 나눈 라벨은 그 줄 그대로 둔다 — '데이터 기반 / 약점 분석',
     // '검정고시 점수 / 대학별 환산' (2026-09-12 대표 지시). 한 덩어리는 한 줄.
     var parts=[].map.call(t.querySelectorAll('tspan'),function(x){return x.textContent.trim()}).filter(Boolean);
+    // 폰 칩만 '데이터 기반' → '학습데이터 기반'(2026-11-29 대표 지시). PC 3D 라벨은 그대로.
+    if(parts[0]==='데이터 기반') parts[0]='학습데이터 기반';
     var sp=document.createElement('span');
     if(parts.length>1){ parts.forEach(function(line,k){ if(k) sp.appendChild(document.createElement('br'));
       sp.appendChild(document.createTextNode(line)); }); }
@@ -2906,9 +3000,16 @@ document.querySelectorAll('.hubitem').forEach(function(item){
     // 폰 칩만 '학습 보고서' → '검정고시 앱'(2026-11-03 대표 지시). PC 3D 라벨은 그대로.
     if(sp.textContent==='학습 보고서') sp.textContent='검정고시 앱';
     labels.appendChild(sp);
+    // 폰 칩에 'AI 학습 보고서'를 '검정고시 앱' 바로 아래 하나 더(2026-11-29 대표 지시)
+    if(sp.textContent==='검정고시 앱'){ var ai=document.createElement('span'); ai.textContent='AI 학습 보고서'; labels.appendChild(ai); }
+    // 약점 분석 아래 '머신러닝 분석 모델'(2026-11-29 대표 '머신러닝 넣을거니까 미리 그걸로 — 로지스틱 회귀, 낱말은 간접적으로').
+    // ※ 2026-11-29 기준 합격 가능성 모델은 연구용(backend/research/pass_model.py)이고 앱 미반영 — 앱에 들어가기 전에는 이 칩·카드를 배포하지 않는다(표시광고).
+    if(parts[1]==='약점 분석'){ var fm=document.createElement('span'); fm.appendChild(document.createTextNode('머신러닝'));
+      fm.appendChild(document.createElement('br')); fm.appendChild(document.createTextNode('분석 모델')); labels.appendChild(fm); }
   });
-  ['.l-chart','.l-pass','.l-bars','.l-weak'].forEach(function(sel){
-    var el=scene.querySelector(sel);if(el) strip.appendChild(el);
+  /* 실점 집중 단원(.l-weak)은 처방전(.l-rx) 안으로 합쳤다(2026-11-29 대표). 과목 균형(.l-bars)도 폰 줄에선 개인 망각곡선(.l-curve)으로 바꿨다(2026-11-29 대표). 학습 성적표(.l-pass)는 폰 줄에서 뺐다 — 단순 기능 카드 대신 AI 학습 보고서의 쪽(과목 균형·처방전·시간 배분)을 보여 준다(2026-11-29 대표 지시) */
+  ['.l-chart','.l-curve','.l-rx','.l-alloc'].forEach(function(sel){
+    var el=scene.querySelector(sel)||host.querySelector('.hcm-extra '+sel);if(el) strip.appendChild(el);
   });
   /* 가운데 보이는 카드에 빛(.lit) — 넘기는 줄(≤719px)에서만. 태블릿은 다 펼쳐 보여 주니 켜지 않는다. */
   if(window.matchMedia('(max-width:719px)').matches){
